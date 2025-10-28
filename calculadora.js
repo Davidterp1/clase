@@ -19,6 +19,10 @@ function dividir(a, b) {
     }
     return a / b;
 }
+function potencia(base, exponente) {
+    return Math.pow(base, exponente);
+}
 
+module.exports = { potencia };
 // Ejemplo de exportación si usas módulos
 module.exports = { dividir };
